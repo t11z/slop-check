@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "resolved_at": "2026-12-07T16:13:56Z",
+  "resolved_at": "2026-12-14T21:34:28Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "models_seen": 464,
+  "models_seen": 469,
   "roles": {
     "generators": [
       {
@@ -142,7 +142,7 @@
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "created": 1789021285,
         "pricing": {
-          "prompt": 5.03e-08,
+          "prompt": 5e-08,
           "completion": 4.8e-07,
           "input_cache_read": 1.8e-08
         },
@@ -536,7 +536,7 @@
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "created": 1789021285,
         "pricing": {
-          "prompt": 5.03e-08,
+          "prompt": 5e-08,
           "completion": 4.8e-07,
           "input_cache_read": 1.8e-08
         },
@@ -625,8 +625,8 @@
     ]
   },
   "changes": [
-    "conformance/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5.1e-08, 'completion': 5.67e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 5.03e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08}",
-    "generators/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5.1e-08, 'completion': 5.67e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 5.03e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08}"
+    "conformance/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5.03e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08}",
+    "generators/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5.03e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08}"
   ],
   "errors": [],
   "notes": []
