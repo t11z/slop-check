@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "resolved_at": "2026-12-14T21:34:28Z",
+  "resolved_at": "2026-12-21T12:19:14Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "models_seen": 469,
+  "models_seen": 482,
   "roles": {
     "generators": [
       {
@@ -142,9 +142,9 @@
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "created": 1789021285,
         "pricing": {
-          "prompt": 5e-08,
-          "completion": 4.8e-07,
-          "input_cache_read": 1.8e-08
+          "prompt": 1.3e-07,
+          "completion": 5.9e-07,
+          "input_cache_read": 2e-09
         },
         "via": "match",
         "selector": "^deepseek/deepseek-v[0-9.]+-flash$",
@@ -536,9 +536,9 @@
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "created": 1789021285,
         "pricing": {
-          "prompt": 5e-08,
-          "completion": 4.8e-07,
-          "input_cache_read": 1.8e-08
+          "prompt": 1.3e-07,
+          "completion": 5.9e-07,
+          "input_cache_read": 2e-09
         },
         "via": "match",
         "selector": "^deepseek/deepseek-v[0-9.]+-flash$",
@@ -625,8 +625,8 @@
     ]
   },
   "changes": [
-    "conformance/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5.03e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08}",
-    "generators/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5.03e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08}"
+    "conformance/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 1.3e-07, 'completion': 5.9e-07, 'input_cache_read': 2e-09}",
+    "generators/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 1.3e-07, 'completion': 5.9e-07, 'input_cache_read': 2e-09}"
   ],
   "errors": [],
   "notes": []
