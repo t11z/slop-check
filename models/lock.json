@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "resolved_at": "2026-12-21T12:19:14Z",
+  "resolved_at": "2026-12-28T13:40:36Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "models_seen": 482,
+  "models_seen": 491,
   "roles": {
     "generators": [
       {
@@ -38,6 +38,7 @@
           "include_reasoning",
           "max_completion_tokens",
           "max_tokens",
+          "parallel_tool_calls",
           "reasoning",
           "reasoning_effort",
           "response_format",
@@ -142,9 +143,9 @@
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "created": 1789021285,
         "pricing": {
-          "prompt": 1.3e-07,
-          "completion": 5.9e-07,
-          "input_cache_read": 2e-09
+          "prompt": 5e-08,
+          "completion": 2.4e-07,
+          "input_cache_read": 1.8e-08
         },
         "via": "match",
         "selector": "^deepseek/deepseek-v[0-9.]+-flash$",
@@ -216,6 +217,7 @@
           "frequency_penalty",
           "include_reasoning",
           "max_tokens",
+          "parallel_tool_calls",
           "presence_penalty",
           "reasoning",
           "reasoning_effort",
@@ -233,9 +235,9 @@
         "key": "generators/anthropic/frontier",
         "family": "anthropic",
         "tier": "frontier",
-        "id": "anthropic/claude-sonnet-5.5",
-        "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
-        "created": 1790618686,
+        "id": "anthropic/claude-sonnet-5.6",
+        "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+        "created": 1797877358,
         "pricing": {
           "prompt": 2e-06,
           "completion": 1e-05,
@@ -255,12 +257,13 @@
             "medium",
             "low"
           ],
-          "default_effort": "high"
+          "default_effort": "medium"
         },
         "supported_parameters": [
           "include_reasoning",
           "max_completion_tokens",
           "max_tokens",
+          "parallel_tool_calls",
           "reasoning",
           "reasoning_effort",
           "response_format",
@@ -348,6 +351,7 @@
           "include_reasoning",
           "max_completion_tokens",
           "max_tokens",
+          "parallel_tool_calls",
           "reasoning",
           "reasoning_effort",
           "response_format",
@@ -407,9 +411,9 @@
         "key": "conformance/anthropic/frontier",
         "family": "anthropic",
         "tier": "frontier",
-        "id": "anthropic/claude-sonnet-5.5",
-        "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
-        "created": 1790618686,
+        "id": "anthropic/claude-sonnet-5.6",
+        "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+        "created": 1797877358,
         "pricing": {
           "prompt": 2e-06,
           "completion": 1e-05,
@@ -428,12 +432,13 @@
             "medium",
             "low"
           ],
-          "default_effort": "high"
+          "default_effort": "medium"
         },
         "supported_parameters": [
           "include_reasoning",
           "max_completion_tokens",
           "max_tokens",
+          "parallel_tool_calls",
           "reasoning",
           "reasoning_effort",
           "response_format",
@@ -518,6 +523,7 @@
           "include_reasoning",
           "max_completion_tokens",
           "max_tokens",
+          "parallel_tool_calls",
           "reasoning",
           "reasoning_effort",
           "response_format",
@@ -536,9 +542,9 @@
         "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
         "created": 1789021285,
         "pricing": {
-          "prompt": 1.3e-07,
-          "completion": 5.9e-07,
-          "input_cache_read": 2e-09
+          "prompt": 5e-08,
+          "completion": 2.4e-07,
+          "input_cache_read": 1.8e-08
         },
         "via": "match",
         "selector": "^deepseek/deepseek-v[0-9.]+-flash$",
@@ -625,8 +631,10 @@
     ]
   },
   "changes": [
-    "conformance/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 1.3e-07, 'completion': 5.9e-07, 'input_cache_read': 2e-09}",
-    "generators/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 5e-08, 'completion': 4.8e-07, 'input_cache_read': 1.8e-08} -> {'prompt': 1.3e-07, 'completion': 5.9e-07, 'input_cache_read': 2e-09}"
+    "conformance/anthropic/frontier: anthropic/claude-sonnet-5.5 -> anthropic/claude-sonnet-5.6 [anthropic/claude-sonnet-5.6-20261221]",
+    "conformance/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 1.3e-07, 'completion': 5.9e-07, 'input_cache_read': 2e-09} -> {'prompt': 5e-08, 'completion': 2.4e-07, 'input_cache_read': 1.8e-08}",
+    "generators/anthropic/frontier: anthropic/claude-sonnet-5.5 -> anthropic/claude-sonnet-5.6 [anthropic/claude-sonnet-5.6-20261221]",
+    "generators/deepseek/cheap: deepseek/deepseek-v4.1-flash pricing {'prompt': 1.3e-07, 'completion': 5.9e-07, 'input_cache_read': 2e-09} -> {'prompt': 5e-08, 'completion': 2.4e-07, 'input_cache_read': 1.8e-08}"
   ],
   "errors": [],
   "notes": []
